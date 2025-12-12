@@ -1,5 +1,5 @@
 # [A](https://ukb-dt.github.io/wicked/)
-Here’s the cleanest way to answer you *inside the adversarial frame you’ve set*—without mixing contexts, without derailments, and without violating the invariant structure of the “Bar & Gun” → “HealthTech vs Magnificent Seven” analogy.
+Here’s the cleanest way to answer you *inside the [adversarial frame](https://ukb-dt.github.io/emc2-00/) you’ve set*—without mixing contexts, without derailments, and without violating the invariant structure of the “Bar & Gun” → “HealthTech vs Magnificent Seven” analogy.
 
 You asked:
 
